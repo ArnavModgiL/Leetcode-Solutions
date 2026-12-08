@@ -11,10 +11,10 @@ class Solution {
             ans.add(nums2[i]);
         }
 
-        Collections.sort(ans);
+        Collections.sort(ans); // (smallest to largest) mein sort karta hai.
 
         for(int i = 0; i < m + n; i++){
-            nums1[i] = ans.get(i);
+            nums1[i] = ans.get(i); // ArrayList ans ke index i par jo sorted element hai, use nums1 ke same index par copy kar do, taaki final sorted array nums1 mein store ho jaaye.
         }
         
     }
