@@ -1,18 +1,18 @@
 class Solution {
     public int[] getConcatenation(int[] nums) {
+        
+        List<Integer> ans = new ArrayList<>();
 
-        int n = nums.length;
-
-        int[] ans = new int[2 * n]; // Array of Length 2n!
-
-
-        for(int i = 0; i < n; i++){
-            ans[i] = nums[i]; 
-
-            ans[i + n] = nums[i];
+        for(int x : nums){
+            ans.add(x);
         }
 
-        return ans;
-        
+        for(int x : nums){
+            ans.add(x);
+        }
+
+        return ans.stream().mapToInt(Integer::intValue).toArray();
     }
+
+
 }
