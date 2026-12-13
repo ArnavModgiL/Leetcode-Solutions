@@ -1,7 +1,20 @@
 class Solution {
     public int majorityElement(int[] nums) {
+
         Arrays.sort(nums);
 
-        return nums[nums.length / 2];
+        int count = 0;
+        int x = nums[nums.length/2];
+
+        for(int num : nums){
+            if(num == x){
+                count++;
+            }
+        }
+
+        if(count > nums.length / 2){
+            return x;
+        }
+        return -1;
     }
 }
