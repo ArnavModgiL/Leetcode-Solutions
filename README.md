@@ -256,5 +256,6 @@ Happy Coding! 🚀
 | [0197-rising-temperature](https://github.com/ArnavModgiL/Leetcode-Solutions/tree/master/0197-rising-temperature) |
 | [0584-find-customer-referee](https://github.com/ArnavModgiL/Leetcode-Solutions/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/ArnavModgiL/Leetcode-Solutions/tree/master/0595-big-countries) |
+| [1075-project-employees-i](https://github.com/ArnavModgiL/Leetcode-Solutions/tree/master/1075-project-employees-i) |
 | [1757-recyclable-and-low-fat-products](https://github.com/ArnavModgiL/Leetcode-Solutions/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
